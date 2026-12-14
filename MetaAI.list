@@ -1,9 +1,10 @@
 # NAME: MetaAI
-# DESC: Meta AI (Web端、移动端、Ray-Ban 眼镜端及 Llama 生态) 分流规则
-# UPDATED: 2026-11
+# DESC: Meta AI & Muse (Web端、移动端、Ray-Ban 眼镜端及 Llama 生态) 分流规则
+# UPDATED: 2026-12
 
-# > Meta AI 核心主站与交互入口
+# > Meta AI & Muse 核心主站与交互入口
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,imagine.meta.com
 
 # > Llama 模型主站、开发者平台与资源库
@@ -20,3 +21,4 @@ DOMAIN-SUFFIX,graph.facebook.com
 
 # > 关键字匹配兜底
 DOMAIN-KEYWORD,meta.ai
+DOMAIN-KEYWORD,muse
