@@ -14,7 +14,6 @@ DOMAIN-SUFFIX,wepay.com
 DOMAIN-SUFFIX,weiyun.com
 DOMAIN-SUFFIX,url.cn
 DOMAIN-SUFFIX,weixinbridge.com
-DOMAIN-SUFFIX,wx.qq.com
 DOMAIN-SUFFIX,servicewechat.com
 
 # > 静态资源、图片、朋友圈视频 CDN
@@ -23,7 +22,6 @@ DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,weixinsxy.com
-DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,wechatlegal.net
 DOMAIN-SUFFIX,wetvinfo.com
 

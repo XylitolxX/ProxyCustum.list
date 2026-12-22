@@ -1,6 +1,6 @@
 # NAME: Claude
 # DESC: Anthropic Claude 网页端、移动端 App、API、MCP生态、专属ASN及风控遥测完整分流规则
-# UPDATED: 2026-11
+# UPDATED: 2026-12-22
 
 # ==================== 1. Claude 核心主站与衍生平台 ====================
 DOMAIN-KEYWORD,anthropic
@@ -35,23 +35,17 @@ DOMAIN-SUFFIX,mcpservertest.online
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net
-DOMAIN,storage.googleapis.com
 DOMAIN,anthropic-com.ghost.io
 
 # ==================== 4. 账号鉴权、特征开关与客服系统 ====================
 DOMAIN,anthropic.auth0.com
 DOMAIN,cdn.growthbook.io
-DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,interface.feedback
 
 # ==================== 5. 监控遥测、错误追踪与关联项目域名 ====================
-DOMAIN-KEYWORD,datadog
-DOMAIN-KEYWORD,sentry
-DOMAIN-KEYWORD,sift
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.usefathom.com
 DOMAIN-SUFFIX,sentry.io
@@ -66,5 +60,3 @@ IP-CIDR6,2607:6bc0::/32,no-resolve
 IP-ASN,399358,no-resolve
 
 # ==================== 7. 客户端应用进程 User-Agent 识别 ====================
-USER-AGENT,Claude*
-USER-AGENT,Anthropic*

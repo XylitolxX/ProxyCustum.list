@@ -1,7 +1,6 @@
-
 # NAME: Gemini
 # DESC: Google Gemini (Bard) Web端、移动端、API及Google AI生态分流规则
-# UPDATED: 2026-11
+# UPDATED: 2026-12-22
 
 # > Gemini 专属主域名与 Web 端入口
 DOMAIN-SUFFIX,gemini.google.com
@@ -68,7 +67,6 @@ DOMAIN,antigravity.googleapis.com
 
 # > 多模态资源、代码沙盒及静态资产
 DOMAIN-SUFFIX,gemini.gstatic.com
-DOMAIN-SUFFIX,apis.google.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 
 # > 关键字匹配兜底

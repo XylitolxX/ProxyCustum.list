@@ -1,3 +1,7 @@
+# NAME: TikTok
+# DESC: 抖音国内域名名单（用户故意命名 TikTok，配 DIRECT 直连，勿配代理）
+# UPDATED: 2026-12-22
+
 DOMAIN,p-aweme-im-img-sign.bytedance.net
 DOMAIN,v5-dy-o-abtest.zjcdn.com
 DOMAIN-SUFFIX,activity-wbsj.com
