@@ -35,17 +35,23 @@ DOMAIN-SUFFIX,mcpservertest.online
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,storage.googleapis.com
 DOMAIN,anthropic-com.ghost.io
 
 # ==================== 4. 账号鉴权、特征开关与客服系统 ====================
 DOMAIN,anthropic.auth0.com
 DOMAIN,cdn.growthbook.io
+DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,interface.feedback
 
 # ==================== 5. 监控遥测、错误追踪与关联项目域名 ====================
+DOMAIN-KEYWORD,datadog
+DOMAIN-KEYWORD,sentry
+DOMAIN-KEYWORD,sift
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.usefathom.com
 DOMAIN-SUFFIX,sentry.io
@@ -59,4 +65,3 @@ IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
 IP-ASN,399358,no-resolve
 
-# ==================== 7. 客户端应用进程 User-Agent 识别 ====================
