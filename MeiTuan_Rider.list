@@ -1,11 +1,10 @@
 # NAME: MeiTuan_Rider
 # DESC: 美团及旗下全业务板块（外卖/骑手履约/单车出行/酒店民宿/快驴/小象/叮咚买菜/出海/支付金融）完整直连规则
-# UPDATED: 2026-11
+# UPDATED: 2026-12-22
+# 引用顺序: AdGuard(REJECT) -> 本规则(DIRECT) -> 国外代理 -> GEOIP,CN,DIRECT,no-resolve -> FINAL
+# 裸 IP 长连接靠主配置 GEOIP,CN,DIRECT,no-resolve 兜底（美团无单一 ASN）
 
 # ==================== 1. 美团核心底层与主站集团域名 ====================
-DOMAIN-KEYWORD,meituan
-DOMAIN-KEYWORD,sankuai
-DOMAIN-KEYWORD,dianping
 DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,meituan.net
 DOMAIN-SUFFIX,meituan.org
@@ -19,14 +18,11 @@ DOMAIN-SUFFIX,neixin.cn
 DOMAIN-SUFFIX,baobaoaichi.cn
 
 # ==================== 2. 美团出行与共享单车生态 (摩拜单车/美团骑车/美团打车) ====================
-DOMAIN-KEYWORD,mobike
 DOMAIN-SUFFIX,mobike.com
 DOMAIN-SUFFIX,mobike.cn
 DOMAIN-SUFFIX,mobike.io
 
 # ==================== 3. 供应链、生鲜电商与 B2B 业务 (快驴/小象/优选/叮咚买菜) ====================
-DOMAIN-KEYWORD,kuailv
-DOMAIN-KEYWORD,ddmc
 DOMAIN-SUFFIX,kuailvzaixian.com
 DOMAIN-SUFFIX,kuailv.meituan.com
 DOMAIN-SUFFIX,xiaoxiang.meituan.com
@@ -42,19 +38,16 @@ DOMAIN-SUFFIX,ddxq.mobi
 DOMAIN-SUFFIX,imaicai.mobi
 
 # ==================== 4. 酒旅、民宿与文娱生态 (美团民宿/榛果/猫眼) ====================
-DOMAIN-KEYWORD,zhenguo
 DOMAIN-SUFFIX,zhenguo.com
 DOMAIN-SUFFIX,zhenguo.net
 DOMAIN-SUFFIX,maoyan.com
 DOMAIN-SUFFIX,gewara.com
 
 # ==================== 5. 美团国际化与出海业务 (KeeTa 外卖生态) ====================
-DOMAIN-KEYWORD,keeta
 DOMAIN-SUFFIX,keeta.com
 DOMAIN-SUFFIX,keeta.global
 
 # ==================== 6. 金融、支付与骑手资金结算牌照 (钱袋宝/美信金融/联名卡) ====================
-DOMAIN-KEYWORD,qiandai
 DOMAIN-SUFFIX,qiandaibao.com
 DOMAIN-SUFFIX,qiandaibao.com.cn
 DOMAIN-SUFFIX,qiandai.com
@@ -116,15 +109,3 @@ DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,kuaishou.com
 DOMAIN-SUFFIX,kwimgs.com
 
-# ==================== 11. 客户端应用进程 User-Agent 全面识别 ====================
-USER-AGENT,meituan*
-USER-AGENT,Meituan*
-USER-AGENT,MeituanGroup*
-USER-AGENT,MeituanDelivery*
-USER-AGENT,MeituanCrowdsource*
-USER-AGENT,banma*
-USER-AGENT,mobike*
-USER-AGENT,Mobike*
-USER-AGENT,kuailv*
-USER-AGENT,KeeTa*
-USER-AGENT,DingDong*
