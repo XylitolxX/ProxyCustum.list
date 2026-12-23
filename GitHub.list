@@ -1,7 +1,4 @@
 # NAME: GitHub
-# DESC: GitHub services
-# UPDATED: 2026-12-22
-
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com

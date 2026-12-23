@@ -1,25 +1,14 @@
 # NAME: WeChat
-# DESC: 微信即时通讯、语音通话、小程序、微信支付及腾讯云CDN直连规则
-# UPDATED: 2026-12-23
-# 引用顺序: AdGuard(REJECT) -> 本规则(DIRECT) -> TaobaoFlashBuy(DIRECT) -> 国外代理/Proxy_All_No_Resolve -> GEOIP,CN,DIRECT,no-resolve -> FINAL
-# 注意: 本规则必须排在 Proxy_All_No_Resolve 之前, 否则 servicewechat.com/qq.com 可能先命中代理名单, 扫码进小程序转圈
-# 扫码链路: 扫码解析(url.cn/wxaurl.cn) -> 小程序包体/网关(servicewechat.com, minorshort.weixin.qq.com) -> HTTPDNS(dns.weixin.qq.com[.cn]) -> 业务域名(淘宝闪购见 TaobaoFlashBuy.list)
-
-# > 微信官方核心主站及域名
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,tenpay.com
 DOMAIN-SUFFIX,wechatpay.com
 DOMAIN-SUFFIX,wepay.com
-
-# > 微信文件传输、短链接与官方服务
 DOMAIN-SUFFIX,weiyun.com
 DOMAIN-SUFFIX,url.cn
 DOMAIN-SUFFIX,weixinbridge.com
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,wxaurl.cn
-
-# > 静态资源、图片、朋友圈视频 CDN
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,gtimg.com
@@ -28,23 +17,15 @@ DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,weixinsxy.com
 DOMAIN-SUFFIX,wechatlegal.net
 DOMAIN-SUFFIX,wetvinfo.com
-
-# > 腾讯长连接调度与移动加速底层（消息收发、VoIP 核心）
 DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,tencent.com
 DOMAIN-SUFFIX,tencent-cloud.com
 DOMAIN-SUFFIX,tencent-cloud.net
-
-# > 小程序 HTTPDNS 与云开发/COS (HTTPDNS 若走代理会拿到代理出口就近 IP, 业务请求绕远转圈)
 DOMAIN,dns.weixin.qq.com.cn
 DOMAIN-SUFFIX,tdnsv5.com
 DOMAIN-SUFFIX,qcloud.com
 DOMAIN-SUFFIX,myqcloud.com
 DOMAIN-SUFFIX,tencentcloudapi.com
-
-# > 关键字匹配兜底
 DOMAIN-KEYWORD,weixin
 DOMAIN-KEYWORD,wechat
-
-# > 裸 IP 长连接兜底（腾讯 ASN，含 IPv6）
 IP-ASN,132203,no-resolve
