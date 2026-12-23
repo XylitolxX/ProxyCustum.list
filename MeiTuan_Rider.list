@@ -1,4 +1,8 @@
 # NAME: MeiTuan_Rider
+# DESC: 美团及旗下全业务板块（外卖/骑手履约/单车出行/酒店民宿/快驴/小象/叮咚买菜/出海/支付金融）完整直连规则
+# UPDATED: 2026-11
+
+# ==================== 1. 美团核心底层与主站集团域名 ====================
 DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,meituan.net
 DOMAIN-SUFFIX,meituan.org
@@ -12,9 +16,13 @@ DOMAIN-SUFFIX,neixin.cn
 DOMAIN-SUFFIX,baobaoaichi.cn
 DOMAIN-SUFFIX,meituan.org.cn
 DOMAIN-SUFFIX,dpurl.cn
+
+# ==================== 2. 美团出行与共享单车生态 (摩拜单车/美团骑车/美团打车) ====================
 DOMAIN-SUFFIX,mobike.com
 DOMAIN-SUFFIX,mobike.cn
 DOMAIN-SUFFIX,mobike.io
+
+# ==================== 3. 供应链、生鲜电商与 B2B 业务 (快驴/小象/优选/叮咚买菜) ====================
 DOMAIN-SUFFIX,kuailvzaixian.com
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,ddcorp.net
@@ -25,36 +33,56 @@ DOMAIN-SUFFIX,ddmc.mobi
 DOMAIN-SUFFIX,dduser.mobi
 DOMAIN-SUFFIX,ddxq.mobi
 DOMAIN-SUFFIX,imaicai.mobi
+
+# ==================== 4. 酒旅、民宿与文娱生态 (美团民宿/榛果/猫眼) ====================
 DOMAIN-SUFFIX,zhenguo.com
 DOMAIN-SUFFIX,zhenguo.net
 DOMAIN-SUFFIX,maoyan.com
 DOMAIN-SUFFIX,gewara.com
+
+# ==================== 5. 美团国际化与出海业务 (KeeTa 外卖生态) ====================
 DOMAIN-SUFFIX,keeta.com
 DOMAIN-SUFFIX,keeta.global
+
+# ==================== 6. 金融、支付与骑手资金结算牌照 (钱袋宝/美信金融/联名卡) ====================
 DOMAIN-SUFFIX,qiandaibao.com
 DOMAIN-SUFFIX,qiandaibao.com.cn
 DOMAIN-SUFFIX,qiandai.com
 DOMAIN-SUFFIX,qian-dai.com
 DOMAIN-SUFFIX,msxfin.com
+
+# ==================== 7. 美团配送履约、骑手端网关与自研长连接加速 ====================
 DOMAIN-SUFFIX,mtyun.com
+
+# ==================== 8. 地图定位、算路导航与基站 WiFi 辅助定位 (腾讯/高德底层) ====================
+# 腾讯地图底层 (美团专送/众包核心算路)
 DOMAIN-SUFFIX,rtmap.com
 DOMAIN-SUFFIX,map.qq.com
 DOMAIN-SUFFIX,lbs.qq.com
 DOMAIN-SUFFIX,gtimg.cn
+# 高德地图底层 (瓦片地图与基站定位)
 DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,amap.cn
 DOMAIN-SUFFIX,autonavi.com
+
+# ==================== 9. 骑手内置通话、智能语音助手与网络降噪 (RTC 底层) ====================
+# 声网 (内置实时网络电话与对讲)
 DOMAIN-SUFFIX,sd-rtn.com
 DOMAIN-SUFFIX,shengwang.cn
 DOMAIN-SUFFIX,agoraio.cn
 DOMAIN-SUFFIX,agora.io
+# 科大讯飞 (订单语音播报与语音交互识别)
 DOMAIN-SUFFIX,xfyun.cn
 DOMAIN-SUFFIX,voicecloud.cn
+
+# ==================== 10. 外部账户互通、微信支付与支付宝实名网关 ====================
+# 支付宝生态与实名提现
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipay.cn
 DOMAIN-SUFFIX,alipayobjects.com
 DOMAIN-SUFFIX,alipaydns.com
 DOMAIN-SUFFIX,aliapp.org
+# 第三方授权登录/分享
 DOMAIN-SUFFIX,weibo.cn
 DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,kwimgs.com

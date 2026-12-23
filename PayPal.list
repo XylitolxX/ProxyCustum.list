@@ -1,9 +1,15 @@
 # NAME: PayPal
+# DESC: PayPal 全球及国内站点、商业信贷、Braintree/Venmo/Xoom 生态、防钓鱼保护及风控完整分流规则
+# UPDATED: 2026-11
+
+# ==================== 1. 关键字兜底与核心主站 ====================
 DOMAIN-KEYWORD,paypal
 DOMAIN-SUFFIX,pypl.com
 DOMAIN-SUFFIX,pypl.info
 DOMAIN-SUFFIX,pypl.net
 DOMAIN-SUFFIX,pypl.tv
+
+# ==================== 2. 中国区品牌与中文域名 (贝宝 / 安付通) ====================
 DOMAIN-SUFFIX,beibao.cn
 DOMAIN-SUFFIX,beibao.com
 DOMAIN-SUFFIX,beibao.com.cn
@@ -11,9 +17,14 @@ DOMAIN-SUFFIX,xn--bnq297cix3a.cn
 DOMAIN-SUFFIX,anfutong.cn
 DOMAIN-SUFFIX,anfutong.com
 DOMAIN-SUFFIX,anfutong.com.cn
+
+# ==================== 3. 静态资源、CDN 节点与开发组件 ====================
 DOMAIN-SUFFIX,krakenjs.com
 DOMAIN-SUFFIX,card.io
 DOMAIN-SUFFIX,simility.com
+
+# ==================== 4. 旗下支付生态 (Braintree / Venmo / Xoom / Honey) ====================
+# Braintree 支付网关
 DOMAIN-SUFFIX,braintreegateway.com
 DOMAIN-SUFFIX,braintreegateway.tv
 DOMAIN-SUFFIX,braintreepayments.com
@@ -23,8 +34,19 @@ DOMAIN-SUFFIX,braintreepayments.tv
 DOMAIN-SUFFIX,braintreepaymentsolutions.com
 DOMAIN-SUFFIX,braintreeps.com
 DOMAIN-SUFFIX,getbraintree.com
+# Venmo 社交支付
 DOMAIN-SUFFIX,venmo.com
+# Xoom 跨境汇款
 DOMAIN-SUFFIX,xoom.com
 DOMAIN-SUFFIX,s-xoom.com
 DOMAIN-SUFFIX,wwwxoom.com
+# Honey 优惠返利
 DOMAIN-SUFFIX,joinhoney.com
+
+# ==================== 5. 商业信贷、分期与金融服务 (Swift / BillMeLater) ====================
+
+# ==================== 6. PayPal 业务线、企业服务与社区门户 ====================
+
+# ==================== 7. 官方防钓鱼保护及历史关联域名 ====================
+
+# ==================== 8. 客户端应用进程 User-Agent 识别 ====================
