@@ -4,6 +4,7 @@
 # 引用顺序: AdGuard(REJECT) -> WeChat(DIRECT) -> 本规则(DIRECT) -> 国外代理/Proxy_All_No_Resolve -> ChinaMax(DIRECT) -> GEOIP,CN,DIRECT,no-resolve -> FINAL
 # 注意: 本规则必须排在 Proxy_All_No_Resolve 之前, 否则 ele.me/taobao.com 可能先命中代理名单绕行转圈
 # 微信小程序包体/支付域名 (servicewechat.com/tenpay.com/qpic.cn 等) 在 WeChat.list, 两份名单配套直连
+# 智能柜扫码: 柜码解析(tb.cn/wxaurl.cn) -> 小程序(servicewechat.com) -> mtop 网关(*.ele.me, 已直连) -> 开柜指令(服务器下发/蓝牙本地连接, 蓝牙不走网络)
 
 # > 淘宝主站及移动 API 网关（订单、抢券、秒杀接口）
 DOMAIN-SUFFIX,taobao.com
@@ -17,12 +18,14 @@ DOMAIN-SUFFIX,tmall.hk
 DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alipay.cn
 DOMAIN-SUFFIX,aliapp.org
 
 # > 阿里云 OSS 配置/素材与风控验证码（闪购配置 ele-jarvis.oss-*.aliyuncs.com、登录风控 alibabachengdun.com，闪购模块亦直连这两项）
 DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,alibabachengdun.com
 DOMAIN-SUFFIX,template.alibaba.com
+DOMAIN,cf.aliyun.com
 
 # > 饿了么 / 本地零售生态（闪购履约、外卖商超及蜂鸟配送接口）
 DOMAIN-SUFFIX,ele.me
@@ -34,6 +37,7 @@ DOMAIN-SUFFIX,fengniaojipei.net
 
 # > 实时位置、配送地图渲染及反作弊（高德 / 菜鸟）
 DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,amap.cn
 DOMAIN-SUFFIX,autonavi.com
 DOMAIN-SUFFIX,cainiao.com
 DOMAIN-SUFFIX,cn-hangzhou.alicloud-android.com

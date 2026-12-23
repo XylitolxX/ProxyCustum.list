@@ -1,7 +1,9 @@
 # NAME: WeChat
 # DESC: 微信即时通讯、语音通话、小程序、微信支付及腾讯云CDN直连规则
-# UPDATED: 2026-12-22
-# 引用顺序: AdGuard(REJECT) -> 本规则(DIRECT) -> 国外代理 -> GEOIP,CN,DIRECT,no-resolve -> FINAL
+# UPDATED: 2026-12-23
+# 引用顺序: AdGuard(REJECT) -> 本规则(DIRECT) -> TaobaoFlashBuy(DIRECT) -> 国外代理/Proxy_All_No_Resolve -> GEOIP,CN,DIRECT,no-resolve -> FINAL
+# 注意: 本规则必须排在 Proxy_All_No_Resolve 之前, 否则 servicewechat.com/qq.com 可能先命中代理名单, 扫码进小程序转圈
+# 扫码链路: 扫码解析(url.cn/wxaurl.cn) -> 小程序包体/网关(servicewechat.com, minorshort.weixin.qq.com) -> HTTPDNS(dns.weixin.qq.com[.cn]) -> 业务域名(淘宝闪购见 TaobaoFlashBuy.list)
 
 # > 微信官方核心主站及域名
 DOMAIN-SUFFIX,weixin.com
@@ -15,11 +17,13 @@ DOMAIN-SUFFIX,weiyun.com
 DOMAIN-SUFFIX,url.cn
 DOMAIN-SUFFIX,weixinbridge.com
 DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,wxaurl.cn
 
 # > 静态资源、图片、朋友圈视频 CDN
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,gtimg.cn
 DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,weixinsxy.com
 DOMAIN-SUFFIX,wechatlegal.net
