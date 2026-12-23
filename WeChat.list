@@ -35,6 +35,13 @@ DOMAIN-SUFFIX,tencent.com
 DOMAIN-SUFFIX,tencent-cloud.com
 DOMAIN-SUFFIX,tencent-cloud.net
 
+# > 小程序 HTTPDNS 与云开发/COS (HTTPDNS 若走代理会拿到代理出口就近 IP, 业务请求绕远转圈)
+DOMAIN,dns.weixin.qq.com.cn
+DOMAIN-SUFFIX,tdnsv5.com
+DOMAIN-SUFFIX,qcloud.com
+DOMAIN-SUFFIX,myqcloud.com
+DOMAIN-SUFFIX,tencentcloudapi.com
+
 # > 关键字匹配兜底
 DOMAIN-KEYWORD,weixin
 DOMAIN-KEYWORD,wechat
