@@ -1,7 +1,9 @@
 # NAME: MeiTuan_Rider
 # DESC: 美团及旗下全业务板块（外卖/骑手履约/单车出行/酒店民宿/快驴/小象/叮咚买菜/出海/支付金融）完整直连规则
-# UPDATED: 2026-12-22
-# 引用顺序: AdGuard(REJECT) -> 本规则(DIRECT) -> 国外代理 -> GEOIP,CN,DIRECT,no-resolve -> FINAL
+# UPDATED: 2026-12-23
+# 引用顺序: AdGuard(REJECT) -> WeChat(DIRECT) -> 本规则(DIRECT) -> 国外代理/Proxy_All_No_Resolve -> ChinaMax(DIRECT) -> GEOIP,CN,DIRECT,no-resolve -> FINAL
+# 注意: 本规则必须排在 Proxy_All_No_Resolve 之前, 否则 meituan.com/sankuai.com 可能先命中代理名单绕行转圈
+# 微信扫码进美团外卖柜-智能交付小程序: 柜码解析(wxaurl.cn/url.cn 在 WeChat.list, dpurl.cn 在本规则) -> 小程序包体(servicewechat.com 在 WeChat.list) -> 业务/开柜/积分权益(*.meituan.com, HTTPDNS d.meituan.net 已被 meituan.net 后缀覆盖) -> 支付(tenpay.com 在 WeChat.list, 钱袋宝/支付宝在本规则); 蓝牙开柜不走网络
 # 裸 IP 长连接靠主配置 GEOIP,CN,DIRECT,no-resolve 兜底（美团无单一 ASN）
 
 # ==================== 1. 美团核心底层与主站集团域名 ====================
@@ -16,6 +18,9 @@ DOMAIN-SUFFIX,dpfile.com
 DOMAIN-SUFFIX,51ping.com
 DOMAIN-SUFFIX,neixin.cn
 DOMAIN-SUFFIX,baobaoaichi.cn
+DOMAIN-SUFFIX,meituan.org.cn
+# 扫码/分享短链 (dpurl.cn CNAME 到 dianping.com, 外卖柜柜码可能走此解析)
+DOMAIN-SUFFIX,dpurl.cn
 
 # ==================== 2. 美团出行与共享单车生态 (摩拜单车/美团骑车/美团打车) ====================
 DOMAIN-SUFFIX,mobike.com
@@ -59,6 +64,7 @@ DOMAIN-SUFFIX,mtyun.com
 DOMAIN-SUFFIX,rtmap.com
 # 高德地图底层 (瓦片地图与基站定位)
 DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,amap.cn
 DOMAIN-SUFFIX,autonavi.com
 
 # ==================== 9. 骑手内置通话、智能语音助手与网络降噪 (RTC 底层) ====================
@@ -71,9 +77,10 @@ DOMAIN-SUFFIX,xfyun.cn
 DOMAIN-SUFFIX,voicecloud.cn
 
 # ==================== 10. 外部账户互通、微信支付与支付宝实名网关 ====================
-# 微信生态与微信支付
+# 微信生态与微信支付 (servicewechat.com/tenpay.com/qpic.cn 等在 WeChat.list, 两份名单配套直连)
 # 支付宝生态与实名提现
 DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipay.cn
 DOMAIN-SUFFIX,alipayobjects.com
 DOMAIN-SUFFIX,alipaydns.com
 DOMAIN-SUFFIX,aliapp.org
