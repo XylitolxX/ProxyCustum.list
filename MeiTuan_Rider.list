@@ -5,6 +5,7 @@
 # 注意: 本规则必须排在 Proxy_All_No_Resolve 之前, 否则 meituan.com/sankuai.com 可能先命中代理名单绕行转圈
 # 微信扫码进美团外卖柜-智能交付小程序: 柜码解析(wxaurl.cn/url.cn 在 WeChat.list, dpurl.cn 在本规则) -> 小程序包体(servicewechat.com 在 WeChat.list) -> 业务/开柜/积分权益(*.meituan.com, HTTPDNS d.meituan.net 已被 meituan.net 后缀覆盖) -> 支付(tenpay.com 在 WeChat.list, 钱袋宝/支付宝在本规则); 蓝牙开柜不走网络
 # 裸 IP 长连接靠主配置 GEOIP,CN,DIRECT,no-resolve 兜底（美团无单一 ASN）
+# 专送骑手全链路: 骑手App/接单/定位上报/培训考试/装备商城/客服IM/扫码柜业务域均为 *.meituan.com/*.meituan.net/*.sankuai.com 后缀覆盖; iOS接单推送走APNs(见APNs名单,本名单不重复); 语音=声网+讯飞, 地图=高德+腾讯, 结算=钱袋宝/支付宝/微信支付
 
 # ==================== 1. 美团核心底层与主站集团域名 ====================
 DOMAIN-SUFFIX,meituan.com
@@ -62,6 +63,9 @@ DOMAIN-SUFFIX,mtyun.com
 # ==================== 8. 地图定位、算路导航与基站 WiFi 辅助定位 (腾讯/高德底层) ====================
 # 腾讯地图底层 (美团专送/众包核心算路)
 DOMAIN-SUFFIX,rtmap.com
+DOMAIN-SUFFIX,map.qq.com
+DOMAIN-SUFFIX,lbs.qq.com
+DOMAIN-SUFFIX,gtimg.cn
 # 高德地图底层 (瓦片地图与基站定位)
 DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,amap.cn
@@ -72,6 +76,7 @@ DOMAIN-SUFFIX,autonavi.com
 DOMAIN-SUFFIX,sd-rtn.com
 DOMAIN-SUFFIX,shengwang.cn
 DOMAIN-SUFFIX,agoraio.cn
+DOMAIN-SUFFIX,agora.io
 # 科大讯飞 (订单语音播报与语音交互识别)
 DOMAIN-SUFFIX,xfyun.cn
 DOMAIN-SUFFIX,voicecloud.cn
