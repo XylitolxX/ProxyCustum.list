@@ -1,7 +1,42 @@
 # NAME: Bybit
-# DESC: Bybit 新加坡节点 IP 段（自 ChinaMax_All 移除）
+# DESC: Bybit 交易所主站、区域站、API/镜像域名及新加坡节点 IP 段完整分流规则
 # UPDATED: 2026-12
 
-# ==================== 1. IP 段 ====================
-IP-CIDR,43.158.0.0/15
-IP-CIDR,43.160.0.0/11
+# ==================== 1. 核心主站与区域站 ====================
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.global
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybit.cloud
+DOMAIN-SUFFIX,bybit.org
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.tr
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.ae
+DOMAIN-SUFFIX,bybit.id
+DOMAIN-SUFFIX,bybitgeorgia.ge
+DOMAIN-SUFFIX,bybit-global.com
+DOMAIN-SUFFIX,bybitglobal.com
+
+# ==================== 2. API 与基础设施 ====================
+DOMAIN-SUFFIX,byapis.com
+DOMAIN-SUFFIX,bycsi.com
+DOMAIN-SUFFIX,bytick.com
+DOMAIN-SUFFIX,bycbe.com
+DOMAIN-SUFFIX,bymj.io
+DOMAIN-SUFFIX,bybit-aws.com
+DOMAIN,bybit-exchange.github.io
+DOMAIN,bybit.ada.support
+
+# ==================== 3. 镜像与备用域名 ====================
+DOMAIN-SUFFIX,byabcde.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,bybdc6.com
+DOMAIN-SUFFIX,byd3c3.com
+DOMAIN-SUFFIX,byffbb.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+DOMAIN-SUFFIX,wsot2022.com
+
+# ==================== 4. IP 段（自 ChinaMax_All 移除） ====================
+IP-CIDR,43.158.0.0/15,no-resolve
+IP-CIDR,43.160.0.0/11,no-resolve
