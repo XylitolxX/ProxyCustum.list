@@ -1,0 +1,7 @@
+# NAME: Bybit
+# DESC: Bybit 新加坡节点 IP 段（自 ChinaMax_All 移除）
+# UPDATED: 2026-12
+
+# ==================== 1. IP 段 ====================
+IP-CIDR,43.158.0.0/15
+IP-CIDR,43.160.0.0/11
