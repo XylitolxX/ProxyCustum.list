@@ -8,6 +8,7 @@ DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
 DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,api.cloudflare.com
 DOMAIN,api.github.com
@@ -67,8 +68,10 @@ DOMAIN,images.workoscdn.com
 DOMAIN,imagine.meta.com
 DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
 DOMAIN,integrate.api.nvidia.com
+DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,js.stripe.com
 DOMAIN,kieai.redpandaai.co
+DOMAIN,lh3.googleusercontent.com
 DOMAIN,llama.developer.meta.com
 DOMAIN,location.microsoft.com
 DOMAIN,northamerica-northeast1-texttospeech.googleapis.com
@@ -107,6 +110,7 @@ DOMAIN,speech.microsoft.com
 DOMAIN,static-oiioii-sg.hogiai.cn
 DOMAIN,static.aiquickdraw.com
 DOMAIN,static.cloudflareinsights.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tempfile.aiquickdraw.com
 DOMAIN,tempfile.redpandaai.co
@@ -239,6 +243,7 @@ DOMAIN-SUFFIX,gateway.ai.cloudflare.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
@@ -383,6 +388,7 @@ DOMAIN-SUFFIX,sso.amazonaws.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stableaudio.com
 DOMAIN-SUFFIX,starling.zijieapi.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
